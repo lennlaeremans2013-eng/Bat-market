@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Admin Producten</title>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<h1>Producten beheren</h1>
+
+<ul id="products"></ul>
+
+<script src="../js/admin.js"></script>
+
+<script>
+
+async function loadProducts(){
+
+const res = await fetch("/api/products")
+
+const products = await res.json()
+
+const list = document.getElementById("products")
+
+products.forEach(p=>{
+
+list.innerHTML += `
+<li>
+<img src="../${p.image}" width="50">
+${p.name} - €${p.price} (stock: ${p.stock})
+</li>
+`
+
+})
+
+}
+
+loadProducts()
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Coca Cola 1.5L",
+    "price": 2.30,
+    "category": "drank",
+    "stock": 50,
+    "image": "images/products/cocacola.png"
+  },
+  {
+    "id": 2,
+    "name": "Lay's Chips",
+    "price": 2.50,
+    "category": "chips",
+    "stock": 30,
+    "image": "images/products/lays.png"
+  },
+  {
+    "id": 3,
+    "name": "M&M's Chocolade",
+    "price": 1.80,
+    "category": "snoep",
+    "stock": 40,
+    "image": "images/products/mms.png"
+  }
+]

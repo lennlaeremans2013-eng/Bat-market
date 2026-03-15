@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+<h2>Admin Login</h2>
+
+<input id="user" placeholder="Username">
+
+<input id="pass" type="password" placeholder="Password">
+
+<button onclick="login()">Login</button>
+
+<script>
+
+function login(){
+
+if(
+document.getElementById("user").value=="admin" &&
+document.getElementById("pass").value=="bat123"
+){
+
+window.location.href="admin.html"
+
+}else{
+
+alert("Foute login")
+
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
